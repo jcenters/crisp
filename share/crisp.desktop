@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Crisp
+Comment=Clean up voice audio in videos and recordings
+Comment[da]=Rens stemmelyd i videoer og optagelser
+Comment[ar]=تنقية صوت الكلام في مقاطع الفيديو والتسجيلات
+Exec=crisp %f
+Icon=crisp
+Terminal=false
+Categories=AudioVideo;Audio;Utility;
+MimeType=video/mp4;video/quicktime;video/x-matroska;video/webm;video/x-msvideo;audio/wav;audio/x-wav;audio/mpeg;audio/mp4;audio/flac;audio/ogg;audio/opus;audio/aac;
+StartupWMClass=crisp
