@@ -11,6 +11,8 @@ ApplicationWindow {
     minimumHeight: 480
     visible: true
     title: "Crisp"
+    // Omarchy sets the monospace alias through Fontconfig.
+    font.family: "monospace"
     color: theme.background
 
     Material.theme: theme.light ? Material.Light : Material.Dark
